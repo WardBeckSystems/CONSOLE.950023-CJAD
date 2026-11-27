@@ -1,0 +1,19 @@
+# 950023 - CJAD
+
+Ward-Beck Systems job **950023**, 1995\|28 (console).
+
+In the archive: [1990-1999/95023 - CJAD](https://wardbecksystems.github.io/WBSps.ca/2026/Consoles/1990-1999/95023%20-%20CJAD/index.html)
+
+Photos, scans, PDFs and drawings are here with their notes (`.md`: date, origin and the text read from each page).
+
+## 8 files
+
+- [1995 - 95023 - DOC - 95023-04-008 - HEADSET LEVEL MIC (traced).dxf](1995%20-%2095023%20-%20DOC%20-%2095023-04-008%20-%20HEADSET%20LEVEL%20MIC%20%28traced%29.dxf)
+- [1995 - 95023 - DOC - 95023-04-008 - HEADSET LEVEL MIC (traced).json](1995%20-%2095023%20-%20DOC%20-%2095023-04-008%20-%20HEADSET%20LEVEL%20MIC%20%28traced%29.json)
+- [1995 - 95023 - DOC - 95023-04-008 - HEADSET LEVEL MIC.jpg](1995%20-%2095023%20-%20DOC%20-%2095023-04-008%20-%20HEADSET%20LEVEL%20MIC.jpg)
+- [1995 - 95023-04-008 - CJAD MIX 96 GUEST TURRET LAYOUT - DRN DRG - ISS 1 (traced).dxf](1995%20-%2095023-04-008%20-%20CJAD%20MIX%2096%20GUEST%20TURRET%20LAYOUT%20-%20DRN%20DRG%20-%20ISS%201%20%28traced%29.dxf)
+- [1995 - 95023-04-008 - CJAD MIX 96 GUEST TURRET LAYOUT - DRN DRG - ISS 1 (traced).json](1995%20-%2095023-04-008%20-%20CJAD%20MIX%2096%20GUEST%20TURRET%20LAYOUT%20-%20DRN%20DRG%20-%20ISS%201%20%28traced%29.json)
+- [1995 - 95023-04-008 - CJAD MIX 96 GUEST TURRET LAYOUT - DRN DRG - ISS 1.jpg](1995%20-%2095023-04-008%20-%20CJAD%20MIX%2096%20GUEST%20TURRET%20LAYOUT%20-%20DRN%20DRG%20-%20ISS%201.jpg)
+
+---
+© Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
